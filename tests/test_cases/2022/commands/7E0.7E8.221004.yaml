@@ -1,23 +1,23 @@
 command_id: 7E0.7E8.221004
 test_cases:
 - expected_values:
-    VOLKSWAGEN_AAT_V2_V2: 0.41406
+    NIVUS_AAT_V2: 0.41406
   response: '7E8056210040035'
 - expected_values:
-    VOLKSWAGEN_AAT_V2_V2: 0.61719
+    NIVUS_AAT_V2: 0.61719
   response: 7E805621004004F
 - expected_values:
-    VOLKSWAGEN_AAT_V2_V2: 1.11719
+    NIVUS_AAT_V2: 1.11719
   response: 7E805621004008F
 - expected_values:
-    VOLKSWAGEN_AAT_V2_V2: 1.34375
+    NIVUS_AAT_V2: 1.34375
   response: 7E80562100400AC
 - expected_values:
-    VOLKSWAGEN_AAT_V2_V2: -10.34375
+    NIVUS_AAT_V2: -10.34375
   response: 7E805621004FAD4
 - expected_values:
-    VOLKSWAGEN_AAT_V2_V2: -1.61719
+    NIVUS_AAT_V2: -1.61719
   response: 7E805621004FF31
 - expected_values:
-    VOLKSWAGEN_AAT_V2_V2: -0.79688
+    NIVUS_AAT_V2: -0.79688
   response: 7E805621004FF9A

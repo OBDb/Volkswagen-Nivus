@@ -1,23 +1,23 @@
 command_id: 7E0.7E8.222027
 test_cases:
 - expected_values:
-    VOLKSWAGEN_FUEL_HIGH_P_ACT: 767.5
+    NIVUS_FUEL_HIGH_P_ACT: 767.5
   response: 7E8056220271DFB
 - expected_values:
-    VOLKSWAGEN_FUEL_HIGH_P_ACT: 787.7
+    NIVUS_FUEL_HIGH_P_ACT: 787.7
   response: 7E8056220271EC5
 - expected_values:
-    VOLKSWAGEN_FUEL_HIGH_P_ACT: 814.4
+    NIVUS_FUEL_HIGH_P_ACT: 814.4
   response: 7E8056220271FD0
 - expected_values:
-    VOLKSWAGEN_FUEL_HIGH_P_ACT: 897.4
+    NIVUS_FUEL_HIGH_P_ACT: 897.4
   response: 7E805622027230E
 - expected_values:
-    VOLKSWAGEN_FUEL_HIGH_P_ACT: 957.8
+    NIVUS_FUEL_HIGH_P_ACT: 957.8
   response: 7E805622027256A
 - expected_values:
-    VOLKSWAGEN_FUEL_HIGH_P_ACT: 959.3
+    NIVUS_FUEL_HIGH_P_ACT: 959.3
   response: '7E8056220272579'
 - expected_values:
-    VOLKSWAGEN_FUEL_HIGH_P_ACT: 959.8
+    NIVUS_FUEL_HIGH_P_ACT: 959.8
   response: 7E805622027257E

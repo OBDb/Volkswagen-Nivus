@@ -1,22 +1,17 @@
 command_id: 710.77A.222A00|fc=1
 test_cases:
 - expected_values:
-    VOLKSWAGEN_MQB_GEN_TRG_V: 14.3
-    VOLKSWAGEN_SSB_VT: 14.3
+    NIVUS_SSB_VT: 14.3
   response: 77A04622A0025
 - expected_values:
-    VOLKSWAGEN_MQB_GEN_TRG_V: 14.4
-    VOLKSWAGEN_SSB_VT: 14.4
+    NIVUS_SSB_VT: 14.4
   response: 77A04622A0026
 - expected_values:
-    VOLKSWAGEN_MQB_GEN_TRG_V: 14.5
-    VOLKSWAGEN_SSB_VT: 14.5
+    NIVUS_SSB_VT: 14.5
   response: 77A04622A0027
 - expected_values:
-    VOLKSWAGEN_MQB_GEN_TRG_V: 14.6
-    VOLKSWAGEN_SSB_VT: 14.6
+    NIVUS_SSB_VT: 14.6
   response: 77A04622A0028
 - expected_values:
-    VOLKSWAGEN_MQB_GEN_TRG_V: 14.7
-    VOLKSWAGEN_SSB_VT: 14.7
+    NIVUS_SSB_VT: 14.7
   response: 77A04622A0029

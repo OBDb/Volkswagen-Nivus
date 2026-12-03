@@ -1,20 +1,20 @@
 command_id: 7E0.7E8.221010|fc=1,c=17
 test_cases:
 - expected_values:
-    VOLKSWAGEN_ENGINE_TORQUE: 0
+    NIVUS_ENG_TQ: 0
   response: '7E8056210100000'
 - expected_values:
-    VOLKSWAGEN_ENGINE_TORQUE: 18.9
+    NIVUS_ENG_TQ: 18.9
   response: 7E80562101000BD
 - expected_values:
-    VOLKSWAGEN_ENGINE_TORQUE: 21
+    NIVUS_ENG_TQ: 21
   response: 7E80562101000D2
 - expected_values:
-    VOLKSWAGEN_ENGINE_TORQUE: 23.1
+    NIVUS_ENG_TQ: 23.1
   response: 7E80562101000E7
 - expected_values:
-    VOLKSWAGEN_ENGINE_TORQUE: 58
+    NIVUS_ENG_TQ: 58
   response: '7E8056210100244'
 - expected_values:
-    VOLKSWAGEN_ENGINE_TORQUE: 61.6
+    NIVUS_ENG_TQ: 61.6
   response: '7E8056210100268'

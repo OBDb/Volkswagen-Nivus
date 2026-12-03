@@ -1,22 +1,17 @@
 command_id: 746.7B0.222609|fc=1
 test_cases:
 - expected_values:
-    VOLKSWAGEN_AAT_746: 24
-    VOLKSWAGEN_AAT_FROMCABIN: -54
+    NIVUS_AAT_746: 24
   response: 7B00462260994
 - expected_values:
-    VOLKSWAGEN_AAT_746: 28
-    VOLKSWAGEN_AAT_FROMCABIN: -50
+    NIVUS_AAT_746: 28
   response: 7B0046226099C
 - expected_values:
-    VOLKSWAGEN_AAT_746: 30
-    VOLKSWAGEN_AAT_FROMCABIN: -48
+    NIVUS_AAT_746: 30
   response: 7B004622609A0
 - expected_values:
-    VOLKSWAGEN_AAT_746: 32
-    VOLKSWAGEN_AAT_FROMCABIN: -46
+    NIVUS_AAT_746: 32
   response: 7B004622609A4
 - expected_values:
-    VOLKSWAGEN_AAT_746: 33
-    VOLKSWAGEN_AAT_FROMCABIN: -45
+    NIVUS_AAT_746: 33
   response: 7B004622609A6

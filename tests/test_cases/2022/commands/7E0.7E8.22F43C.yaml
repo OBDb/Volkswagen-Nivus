@@ -1,23 +1,23 @@
 command_id: 7E0.7E8.22F43C
 test_cases:
 - expected_values:
-    VOLKSWAGEN_EXH_GAS_T: 597.2
+    NIVUS_EXH_GAS_T: 597.2
   response: 7E80562F43C18E4
 - expected_values:
-    VOLKSWAGEN_EXH_GAS_T: 639.7
+    NIVUS_EXH_GAS_T: 639.7
   response: 7E80562F43C1A8D
 - expected_values:
-    VOLKSWAGEN_EXH_GAS_T: 642.9
+    NIVUS_EXH_GAS_T: 642.9
   response: 7E80562F43C1AAD
 - expected_values:
-    VOLKSWAGEN_EXH_GAS_T: 661.5
+    NIVUS_EXH_GAS_T: 661.5
   response: 7E80562F43C1B67
 - expected_values:
-    VOLKSWAGEN_EXH_GAS_T: 667.1
+    NIVUS_EXH_GAS_T: 667.1
   response: 7E80562F43C1B9F
 - expected_values:
-    VOLKSWAGEN_EXH_GAS_T: 682.3
+    NIVUS_EXH_GAS_T: 682.3
   response: 7E80562F43C1C37
 - expected_values:
-    VOLKSWAGEN_EXH_GAS_T: 696.5
+    NIVUS_EXH_GAS_T: 696.5
   response: 7E80562F43C1CC5

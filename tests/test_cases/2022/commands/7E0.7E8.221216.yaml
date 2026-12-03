@@ -1,23 +1,23 @@
 command_id: 7E0.7E8.221216
 test_cases:
 - expected_values:
-    VOLKSWAGEN_REL_LOAD: 12.16552
+    NIVUS_REL_LOAD: 12.16552
   response: '7E8056212160207'
 - expected_values:
-    VOLKSWAGEN_REL_LOAD: 16.90046
+    NIVUS_REL_LOAD: 16.90046
   response: 7E80562121602D1
 - expected_values:
-    VOLKSWAGEN_REL_LOAD: 16.97078
+    NIVUS_REL_LOAD: 16.97078
   response: 7E80562121602D4
 - expected_values:
-    VOLKSWAGEN_REL_LOAD: 33.23836
+    NIVUS_REL_LOAD: 33.23836
   response: 7E805621216058A
 - expected_values:
-    VOLKSWAGEN_REL_LOAD: 47.23222
+    NIVUS_REL_LOAD: 47.23222
   response: 7E80562121607DF
 - expected_values:
-    VOLKSWAGEN_REL_LOAD: 75.12619
+    NIVUS_REL_LOAD: 75.12619
   response: 7E8056212160C85
 - expected_values:
-    VOLKSWAGEN_REL_LOAD: 93.03458
+    NIVUS_REL_LOAD: 93.03458
   response: 7E8056212160F81

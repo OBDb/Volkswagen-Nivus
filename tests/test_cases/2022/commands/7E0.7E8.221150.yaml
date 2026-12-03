@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.221150
 test_cases:
 - expected_values:
-    VOLKSWAGEN_MISFIRES_C3_ECM: 4172
+    NIVUS_MISFIRES_C3: 4172
   response: 7E805621150104C
 - expected_values:
-    VOLKSWAGEN_MISFIRES_C3_ECM: 4173
+    NIVUS_MISFIRES_C3: 4173
   response: 7E805621150104D
 - expected_values:
-    VOLKSWAGEN_MISFIRES_C3_ECM: 4174
+    NIVUS_MISFIRES_C3: 4174
   response: 7E805621150104E
