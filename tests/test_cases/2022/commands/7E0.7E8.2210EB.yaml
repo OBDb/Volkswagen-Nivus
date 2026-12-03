@@ -1,20 +1,20 @@
 command_id: 7E0.7E8.2210EB
 test_cases:
 - expected_values:
-    VOLKSWAGEN_CRANK_ROT_ANG: 55.2
+    NIVUS_CRANK_ROT_ANG: 55.2
   response: 7E8056210EB0228
 - expected_values:
-    VOLKSWAGEN_CRANK_ROT_ANG: 59
+    NIVUS_CRANK_ROT_ANG: 59
   response: 7E8056210EB024E
 - expected_values:
-    VOLKSWAGEN_CRANK_ROT_ANG: 62.6
+    NIVUS_CRANK_ROT_ANG: 62.6
   response: 7E8056210EB0272
 - expected_values:
-    VOLKSWAGEN_CRANK_ROT_ANG: 64.9
+    NIVUS_CRANK_ROT_ANG: 64.9
   response: 7E8056210EB0289
 - expected_values:
-    VOLKSWAGEN_CRANK_ROT_ANG: 65.8
+    NIVUS_CRANK_ROT_ANG: 65.8
   response: 7E8056210EB0292
 - expected_values:
-    VOLKSWAGEN_CRANK_ROT_ANG: 66.3
+    NIVUS_CRANK_ROT_ANG: 66.3
   response: 7E8056210EB0297

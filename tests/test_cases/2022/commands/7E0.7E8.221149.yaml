@@ -1,10 +1,8 @@
 command_id: 7E0.7E8.221149
 test_cases:
 - expected_values:
-    VOLKSWAGEN_BOOST_P_CMD: 0
-    VOLKSWAGEN_PQ35_BOOST_P_CMD: 0
+    NIVUS_MISFIRES_1000REV_C4: 0
   response: '7E8056211490000'
 - expected_values:
-    VOLKSWAGEN_BOOST_P_CMD: 2
-    VOLKSWAGEN_PQ35_BOOST_P_CMD: 2
+    NIVUS_MISFIRES_1000REV_C4: 2
   response: '7E8056211490002'

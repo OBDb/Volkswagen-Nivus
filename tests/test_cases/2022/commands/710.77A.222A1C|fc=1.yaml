@@ -1,23 +1,23 @@
 command_id: 710.77A.222A1C|fc=1
 test_cases:
 - expected_values:
-    VOLKSWAGEN_GEN_CURRENT: 34.8
+    NIVUS_GEN_CURRENT: 34.8
   response: 77A05622A1C0102
 - expected_values:
-    VOLKSWAGEN_GEN_CURRENT: 36.1
+    NIVUS_GEN_CURRENT: 36.1
   response: 77A05622A1C010F
 - expected_values:
-    VOLKSWAGEN_GEN_CURRENT: 41.1
+    NIVUS_GEN_CURRENT: 41.1
   response: 77A05622A1C0141
 - expected_values:
-    VOLKSWAGEN_GEN_CURRENT: 44.1
+    NIVUS_GEN_CURRENT: 44.1
   response: 77A05622A1C015F
 - expected_values:
-    VOLKSWAGEN_GEN_CURRENT: 54.5
+    NIVUS_GEN_CURRENT: 54.5
   response: 77A05622A1C01C7
 - expected_values:
-    VOLKSWAGEN_GEN_CURRENT: 55.1
+    NIVUS_GEN_CURRENT: 55.1
   response: 77A05622A1C01CD
 - expected_values:
-    VOLKSWAGEN_GEN_CURRENT: 62
+    NIVUS_GEN_CURRENT: 62
   response: 77A05622A1C0212

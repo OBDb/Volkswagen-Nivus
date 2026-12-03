@@ -1,23 +1,23 @@
 command_id: 7E0.7E8.2211AD
 test_cases:
 - expected_values:
-    VOLKSWAGEN_MAF_CMD: 6.7
+    NIVUS_MAF_CMD: 6.7
   response: 7E8056211AD0043
 - expected_values:
-    VOLKSWAGEN_MAF_CMD: 7.6
+    NIVUS_MAF_CMD: 7.6
   response: 7E8056211AD004C
 - expected_values:
-    VOLKSWAGEN_MAF_CMD: 9.4
+    NIVUS_MAF_CMD: 9.4
   response: 7E8056211AD005E
 - expected_values:
-    VOLKSWAGEN_MAF_CMD: 37.7
+    NIVUS_MAF_CMD: 37.7
   response: 7E8056211AD0179
 - expected_values:
-    VOLKSWAGEN_MAF_CMD: 37.8
+    NIVUS_MAF_CMD: 37.8
   response: 7E8056211AD017A
 - expected_values:
-    VOLKSWAGEN_MAF_CMD: 47.3
+    NIVUS_MAF_CMD: 47.3
   response: 7E8056211AD01D9
 - expected_values:
-    VOLKSWAGEN_MAF_CMD: 74.4
+    NIVUS_MAF_CMD: 74.4
   response: 7E8056211AD02E8

@@ -1,26 +1,20 @@
 command_id: 7E0.7E8.22F446
 test_cases:
 - expected_values:
-    VOLKSWAGEN_AAT_7E0_7E0: 22
-    VOLKSWAGEN_AAT_V4: 22
+    NIVUS_AAT_7E0_7E0: 22
   response: 7E80462F4463E
 - expected_values:
-    VOLKSWAGEN_AAT_7E0_7E0: 24
-    VOLKSWAGEN_AAT_V4: 24
+    NIVUS_AAT_7E0_7E0: 24
   response: 7E80462F44640
 - expected_values:
-    VOLKSWAGEN_AAT_7E0_7E0: 27
-    VOLKSWAGEN_AAT_V4: 27
+    NIVUS_AAT_7E0_7E0: 27
   response: 7E80462F44643
 - expected_values:
-    VOLKSWAGEN_AAT_7E0_7E0: 29
-    VOLKSWAGEN_AAT_V4: 29
+    NIVUS_AAT_7E0_7E0: 29
   response: 7E80462F44645
 - expected_values:
-    VOLKSWAGEN_AAT_7E0_7E0: 31
-    VOLKSWAGEN_AAT_V4: 31
+    NIVUS_AAT_7E0_7E0: 31
   response: 7E80462F44647
 - expected_values:
-    VOLKSWAGEN_AAT_7E0_7E0: 33
-    VOLKSWAGEN_AAT_V4: 33
+    NIVUS_AAT_7E0_7E0: 33
   response: 7E80462F44649

@@ -1,14 +1,14 @@
 command_id: 7E1.7E9.223803
 test_cases:
 - expected_values:
-    VOLKSWAGEN_MQB_TCM_BRAKE_P: -261.01
+    NIVUS_MQB_TCM_BRAKE_P_RAW: 2970
   response: 7E9056238030B9A
 - expected_values:
-    VOLKSWAGEN_MQB_TCM_BRAKE_P: -30.61
+    NIVUS_MQB_TCM_BRAKE_P_RAW: 3060
   response: 7E9056238030BF4
 - expected_values:
-    VOLKSWAGEN_MQB_TCM_BRAKE_P: -81.76
+    NIVUS_MQB_TCM_BRAKE_P_RAW: 4320
   response: 7E90562380310E0
 - expected_values:
-    VOLKSWAGEN_MQB_TCM_BRAKE_P: 302.25
+    NIVUS_MQB_TCM_BRAKE_P_RAW: 4470
   response: '7E9056238031176'

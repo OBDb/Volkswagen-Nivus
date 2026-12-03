@@ -1,20 +1,20 @@
 command_id: 7E0.7E8.22F431
 test_cases:
 - expected_values:
-    VOLKSWAGEN_CLR_DIST: 8457
+    NIVUS_CLR_DIST: 8457
   response: 7E80562F4312109
 - expected_values:
-    VOLKSWAGEN_CLR_DIST: 8461
+    NIVUS_CLR_DIST: 8461
   response: 7E80562F431210D
 - expected_values:
-    VOLKSWAGEN_CLR_DIST: 8462
+    NIVUS_CLR_DIST: 8462
   response: 7E80562F431210E
 - expected_values:
-    VOLKSWAGEN_CLR_DIST: 8466
+    NIVUS_CLR_DIST: 8466
   response: 7E80562F4312112
 - expected_values:
-    VOLKSWAGEN_CLR_DIST: 8469
+    NIVUS_CLR_DIST: 8469
   response: 7E80562F4312115
 - expected_values:
-    VOLKSWAGEN_CLR_DIST: 8471
+    NIVUS_CLR_DIST: 8471
   response: 7E80562F4312117

@@ -1,23 +1,23 @@
 command_id: 7E0.7E8.22F41F
 test_cases:
 - expected_values:
-    VOLKSWAGEN_RUNTM: 99
+    NIVUS_RUNTM: 99
   response: 7E80562F41F0063
 - expected_values:
-    VOLKSWAGEN_RUNTM: 124
+    NIVUS_RUNTM: 124
   response: 7E80562F41F007C
 - expected_values:
-    VOLKSWAGEN_RUNTM: 199
+    NIVUS_RUNTM: 199
   response: 7E80562F41F00C7
 - expected_values:
-    VOLKSWAGEN_RUNTM: 220
+    NIVUS_RUNTM: 220
   response: 7E80562F41F00DC
 - expected_values:
-    VOLKSWAGEN_RUNTM: 242
+    NIVUS_RUNTM: 242
   response: 7E80562F41F00F2
 - expected_values:
-    VOLKSWAGEN_RUNTM: 269
+    NIVUS_RUNTM: 269
   response: 7E80562F41F010D
 - expected_values:
-    VOLKSWAGEN_RUNTM: 682
+    NIVUS_RUNTM: 682
   response: 7E80562F41F02AA
